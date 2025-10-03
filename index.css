@@ -1,0 +1,44 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h2{
+    text-align: center;
+    color: aqua;
+    text-shadow: 2px 2px 4px black;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 18px;
+    text-align: center;
+    border: 3px solid white;
+    background-color: grey;
+    padding: 10px;
+}
+tr{
+    border-bottom: 1px solid #ddd;
+    padding: 50px;
+}
+th{
+    background-color: aqua;
+    color: black;
+    padding: 10px;
+}
+td{
+    padding: 10px;
+    color: white;
+    font-size: larger;
+}
+tr:hover{
+    background-color: gold;
+    color: black;
+    font-weight: bold;
+}
+th:hover{
+    background-color: silver;
+    color: black;
+    font-weight: bold;
+}
